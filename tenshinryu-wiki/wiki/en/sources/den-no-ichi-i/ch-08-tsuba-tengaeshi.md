@@ -103,7 +103,7 @@ daitō placed at their side, or of the wakizashi, and tries to draw.
 
 ▶
 
-Seiza in Ogi-zahō
+Seiza in Ogiza�
 
 Place the right hand on the floor
 
@@ -158,7 +158,7 @@ Movement Sequence (Migi-okigatana)
 1.
 
 With the sword placed on the right (Migi-okigatana), sit in Seiza (
-Ogi-zahō (
+Ogiza� (
 ).
 
 扇坐
@@ -232,7 +232,7 @@ the right hand, and hold the sword with the thumb holding down the tsuba.
 
 ▶
 
-Seiza in Ogi-zahō
+Seiza in Ogiza�
 
 Place the right hand on the floor
 

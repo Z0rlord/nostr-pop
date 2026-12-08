@@ -75,7 +75,7 @@ draw.
 
 ▶
 
-Seiza in Ogi-zahō
+Seiza in Ogiza�
 
 ▶
 
@@ -119,7 +119,7 @@ Movement Sequence (Migi-okigatana)
 1.
 
 With the sword placed on the right (Migi-okigatana), sit in Seiza (
-Ogi-zahō (
+Ogiza� (
 ).
 
 扇坐
@@ -206,7 +206,7 @@ the kojiri is positioned to the right of the Nakazumi.
 
 ▶
 
-Seiza in Ogi-zahō
+Seiza in Ogiza�
 
 Take up the sword
 
