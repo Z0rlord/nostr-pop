@@ -33,7 +33,7 @@ updated: '2026-06-30'
 
 ## Παραλλαγές
 
-- Left or right foot forward; **Shumokuashi**; **Tendachi** — all **Taimen (対面 / Tosyadachi 刀者立)**
+- Left or right foot forward; **Shumoku-ashi**; **Tendachi** — all **Taimen (対面 / Tosyadachi 刀者立)**
 
 ## Battojutsu
 

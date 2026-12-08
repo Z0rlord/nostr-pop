@@ -27,8 +27,8 @@ Crossing a **log suspension bridge** (or any unstable footing where lateral swin
 
 ## Footwork stages
 
-1. Shumokuashi defend → step front foot to counter
-2. Shumokuashi defend and counter in shumokuashi
-3. Feet fixed on defend → shumokuashi on counter
+1. Shumoku-ashi defend → step front foot to counter
+2. Shumoku-ashi defend and counter in shumoku-ashi
+3. Feet fixed on defend → shumoku-ashi on counter
 
 [[techniques/tachiai-12-kata]]
