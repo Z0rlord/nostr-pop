@@ -51,7 +51,7 @@ Body size and terrain vary — angles are optimization guides, not rigid rules.
 
 ## Variaciones (no exhaustivo)
 
-- Foot switch; **Sanmi** stances; **Tendachi** (Musubi, Hesoku); **Shumokuashi** 撞木足; **Bajyodachi** 馬上立; In/Yo pairs; countless combinations — learn basics here, refine under instruction.
+- Foot switch; **Sanmi** stances; **Tendachi** (Musubi, Hesoku); **Shumoku-ashi** 撞木足; **Bajyodachi** 馬上立; In/Yo pairs; countless combinations — learn basics here, refine under instruction.
 - Parent: [[concepts/miden-kurai-no-koto]]
 
 Versión completa: [inglés](../../../en/concepts/kurai/fundamentals.md) · [japonés](../../../ja/concepts/kurai/fundamentals.md)

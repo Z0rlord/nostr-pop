@@ -43,7 +43,7 @@ Alguns usam **Ogesanokurai** (大袈裟の位) / **Hassonokurai** (八草の位)
 
 - O **Nukiai n.º 2** era historicamente ensinado **primeiro**, porque o Omokage era considerado difícil demais (texto japonês).
 - As etapas costumam progredir de parado → caminhando → correndo, com o **Hisen** (飛扇, arremesso de leque) opcional como finta antes do saque.
-- Variações de deslocamento: **Shumokuashi** (撞木足), **Yagyūgoshi** (柳生腰), **Torabashiri** (虎走).
+- Variações de deslocamento: **Shumoku-ashi** (撞木足), **Yagyūgoshi** (柳生腰), **Torabashiri** (虎走).
 
 ## Pedagogia
 

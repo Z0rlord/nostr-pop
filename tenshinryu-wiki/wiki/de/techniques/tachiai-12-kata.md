@@ -43,7 +43,7 @@ Algunos usan **Ogesanokurai** (大袈裟の位) / **Hassonokurai** (八草の位
 
 - **Nukiai #2** se enseñaba históricamente **primero** porque Omokage se consideraba demasiado difícil (texto JP).
 - Las etapas suelen progresar: estático → caminando → corriendo; con **Hisen** (飛扇 — lanzamiento de abanico) opcional como engaño antes del desenfundado.
-- Variantes de desplazamiento: **Shumokuashi** (撞木足), **Yagyugoshi** (柳生腰), **Torabashiri** (虎走).
+- Variantes de desplazamiento: **Shumoku-ashi** (撞木足), **Yagyugoshi** (柳生腰), **Torabashiri** (虎走).
 
 ## Pedagogía
 

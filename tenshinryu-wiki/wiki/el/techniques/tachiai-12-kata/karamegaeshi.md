@@ -21,7 +21,7 @@ updated: '2026-06-30'
 
 Standing/walking; enemy sudden one-hand **horizontal** cut.
 
-1. Quick draw; tip up (**Fudoken** 不動剣); left foot diagonal back; block on shinogi; both feet **Shumokuashi**
+1. Quick draw; tip up (**Fudoken** 不動剣); left foot diagonal back; block on shinogi; both feet **Shumoku-ashi**
 2. Entangle — rotate sword right
 3. Pull pommel to chest center; left hand on pommel
 4. Right leg forward; push pommel — cut/stab right arm and right armpit; extreme forward lean

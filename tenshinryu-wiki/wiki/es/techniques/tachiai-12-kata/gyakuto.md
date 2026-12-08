@@ -19,7 +19,7 @@ updated: '2026-06-30'
 
  *(Resumen automático del texto fuente; consulte la versión inglesa para detalle.)*
 
-Left hand on scabbard; right **sakate** (reverse grip) on tsuka. Hug sword to right shoulder; oblique rear-right; **Shumokuashi**. Drop scabbard, high draw; switch to **junte** overhead; pull left leg back; **kesagake** right to left.
+Left hand on scabbard; right **sakate** (reverse grip) on tsuka. Hug sword to right shoulder; oblique rear-right; **Shumoku-ashi**. Drop scabbard, high draw; switch to **junte** overhead; pull left leg back; **kesagake** right to left.
 
 Usually **Kumoinokurai** (not Ogesan) → Sekiun → Seigan. Tenkachiburui / Sakatenoto.
 

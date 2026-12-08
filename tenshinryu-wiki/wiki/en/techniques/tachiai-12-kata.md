@@ -46,7 +46,7 @@ Some use **Ogesanokurai** (大袈裟の位) / **Hassonokurai** (八草の位) in
 
 - **Nukiai #2** was historically taught **first** because Omokage was considered too difficult (JP text).
 - Stages often progress: static → walking → running; with optional **Hisen** (飛扇 — fan throw) as feint before draw.
-- Footwork variants: **Shumokuashi** (撞木足), **Yagyugoshi** (柳生腰), **Torabashiri** (虎走).
+- Footwork variants: **Shumoku-ashi** (撞木足), **Yagyugoshi** (柳生腰), **Torabashiri** (虎走).
 
 ## Pedagogy
 

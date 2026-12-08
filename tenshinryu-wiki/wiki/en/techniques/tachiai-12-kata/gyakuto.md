@@ -19,7 +19,7 @@ updated: 2026-06-29
 
 ## Version A — Prevent grab
 
-Left hand on scabbard; right **sakate** (reverse grip) on tsuka. Hug sword to right shoulder; oblique rear-right; **Shumokuashi**. Drop scabbard, high draw; switch to **junte** overhead; pull left leg back; **kesagake** right to left.
+Left hand on scabbard; right **sakate** (reverse grip) on tsuka. Hug sword to right shoulder; oblique rear-right; **Shumoku-ashi**. Drop scabbard, high draw; switch to **junte** overhead; pull left leg back; **kesagake** right to left.
 
 Usually **Kumoinokurai** (not Ogesan) → Sekiun → Seigan. Tenkachiburui / Sakatenoto.
 
