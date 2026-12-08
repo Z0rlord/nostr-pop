@@ -75,7 +75,7 @@ For beginners, there is a training method done empty-handed (Mute
 扇坐
 拍手
 
-From Ogiza� (
+From Ogiza (
 ), open both palms and spread the arms straight out to the
 sides. At the same moment as you clap the hands together in front of the chest
 (Kashiwade
@@ -106,7 +106,7 @@ movements of tōnō (
 
 ▶
 
-Seiza in Ogiza�
+Seiza in Ogiza
 
 Place the hands on the sword and
 close both knees
@@ -199,7 +199,7 @@ hip
 Movement Sequence
 1.
 
-静坐) in Ogiza�.
+静坐) in Ogiza.
 
 Sit in Seiza (
 
@@ -373,7 +373,7 @@ right thighs.
 
 ▶
 
-Seiza in Ogiza�
+Seiza in Ogiza
 
 Place the hands on the sword and
 close both knees
@@ -521,7 +521,7 @@ slightly faster than the sword.
 — When finishing seated
 After step 17 of the Movement Sequence, you may also finish by sitting down
 (Chakuza) directly from Kiza.
-In that case, from Kiza, put the insteps of both feet on the floor and come into Ogiza�.
+In that case, from Kiza, put the insteps of both feet on the floor and come into Ogiza.
 Then, as when finishing standing, sheathe the sword completely, place both hands
 in Hirate at the base of the thighs, then lower both hands to the inner thighs, and
 finish by sitting in Seiza.

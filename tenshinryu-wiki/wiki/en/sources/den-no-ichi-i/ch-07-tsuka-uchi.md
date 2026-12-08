@@ -85,7 +85,7 @@ izashi (
 
 ‚ñ∂
 
-Ogizaç
+Ogiza
 
 ‚ñ∂
 
@@ -147,7 +147,7 @@ With the sword placed on the right (Migi-okigatana), sit in Seiza (
 , "quiet
 sitting"; not to be confused with
 seiza, a term created after the Meiji era)
-in Ogizaç (
+in Ogiza (
 ). Since this is Shin no Ma, always place the Tsukagashira
 beside the kneecap.
 
@@ -308,7 +308,7 @@ body.
 
 ‚ñ∂
 
-Ogizaç
+Ogiza
 
 Take up the sword
 
@@ -355,7 +355,7 @@ Move the left hand to the left hip
 Lower both hands
 
 Key Learning Points
-‚Äî Learn the correct way of sitting down, correct Ogizaç, and the correct posture
+‚Äî Learn the correct way of sitting down, correct Ogiza, and the correct posture
 of Iai-goshi (
 , the hips of Iai
 , "sitting and facing the other"; not

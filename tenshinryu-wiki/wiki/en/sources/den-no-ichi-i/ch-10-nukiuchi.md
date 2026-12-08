@@ -157,7 +157,7 @@ draw.
 
 ‚ñ∂
 
-Seiza in Ogizaç
+Seiza in Ogiza
 
 Take up the sword
 
@@ -267,7 +267,7 @@ Movement Sequence (Hidari-okigatana)
 1.
 
 With the sword placed on the left (Hidari-okigatana), sit in Seiza (
-Ogizaç (
+Ogiza (
 ).
 
 ÊâáÂùê
@@ -484,7 +484,7 @@ and the left hand and sword are lowered naturally to the side of the body.
 
 ‚ñ∂
 
-Seiza in Ogizaç
+Seiza in Ogiza
 
 Take up the sword
 
@@ -657,7 +657,7 @@ After step 18 of the Movement Sequence, you may also finish by sitting down
 
 ÁùÄÂ∫ß
 
-In that case, from Kiza, put the insteps of both feet on the floor and come into Ogizaç.
+In that case, from Kiza, put the insteps of both feet on the floor and come into Ogiza.
 Then, as when finishing standing, sheathe the sword completely, place the sword
 on the left, or change it to the right hand and place it on the right side, etc., and fin‚Äê
 
