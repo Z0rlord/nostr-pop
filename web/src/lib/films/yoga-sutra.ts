@@ -50,7 +50,7 @@ function parseVimeoIdFromUrl(raw: string): string | undefined {
 }
 
 /** Default YouTube video ID for the official trailer (unlisted on @theyogasutramovie). */
-export const DEFAULT_YOGA_SUTRA_TRAILER_YOUTUBE_ID = "3s25kGpkMYo";
+export const DEFAULT_YOGA_SUTRA_TRAILER_YOUTUBE_ID = "cB2WWjoLEFY";
 
 function parseYouTubeIdFromUrl(raw: string): string | undefined {
   const shortMatch = raw.match(/youtu\.be\/([\w-]{11})/);
