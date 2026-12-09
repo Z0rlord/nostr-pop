@@ -140,3 +140,68 @@ export function yogaSutraBuySats(): number {
 
 export function yogaSutraRentSats(): number {
   return parsePositiveInt(
+    process.env.FILM_YOGA_SUTRA_RENT_SATS,
+    DEFAULT_YOGA_SUTRA_RENT_SATS
+  );
+}
+
+export function yogaSutraBuyPriceCents(): number {
+  return parsePositiveInt(
+    process.env.FILM_YOGA_SUTRA_BUY_STRIPE_PRICE_CENTS ??
+      process.env.FILM_YOGA_SUTRA_STRIPE_PRICE_CENTS,
+    DEFAULT_YOGA_SUTRA_BUY_PRICE_CENTS
+  );
+}
+
+export function yogaSutraRentPriceCents(): number {
+  return parsePositiveInt(
+    process.env.FILM_YOGA_SUTRA_RENT_STRIPE_PRICE_CENTS,
+    DEFAULT_YOGA_SUTRA_RENT_PRICE_CENTS
+  );
+}
+
+export function yogaSutraTierSats(tier: FilmPurchaseTier): number {
+  return tier === "buy" ? yogaSutraBuySats() : yogaSutraRentSats();
+}
+
+export function yogaSutraTierPriceCents(tier: FilmPurchaseTier): number {
+  return tier === "buy" ? yogaSutraBuyPriceCents() : yogaSutraRentPriceCents();
+}
+
+export function yogaSutraTierConfig(tier: FilmPurchaseTier): YogaSutraTierConfig {
+  const cents = yogaSutraTierPriceCents(tier);
+  return {
+    tier,
+    label: tier === "buy" ? "Own + download" : "Stream 48 hours",
+    description:
+      tier === "buy"
+        ? "Permanent access and download"
+        : "Stream for 48 hours — no download",
+    sats: yogaSutraTierSats(tier),
+    cents,
+    usd: cents / 100,
+  };
+}
+
+export function yogaSutraTiers(): YogaSutraTierConfig[] {
+  return [yogaSutraTierConfig("buy"), yogaSutraTierConfig("rent")];
+}
+
+/** @deprecated Use yogaSutraBuySats */
+export function yogaSutraPriceSats(): number {
+  return yogaSutraBuySats();
+}
+
+/** @deprecated Use yogaSutraBuyPriceCents */
+export function yogaSutraPriceCents(): number {
+  return yogaSutraBuyPriceCents();
+}
+
+/** @deprecated Use yogaSutraTierConfig("buy").usd */
+export function yogaSutraPriceUsd(): number {
+  return yogaSutraBuyPriceCents() / 100;
+}
+
+export function yogaSutraRentExpiresAt(from = Date.now()): string {
+  return new Date(from + YOGA_SUTRA_RENT_DURATION_MS).toISOString();
+}
