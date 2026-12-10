@@ -139,6 +139,7 @@ Questions first: [[faq/index|Questions and answers]]. Is Tenshinryu connected to
 | [[reiho/okigatana|Okigatana 置刀 — Placing the Sword]] | In/Yō/An placements indoors |
 | [[reiho/sageto|Sagetō 提刀 — Carrying the Sword]] | Ordinary, ceremonial, and tachi forms |
 | [[reiho/taito-datto|Taitō 帯刀 and Dattō 脱刀]] | Wearing and removing; four honzashi styles |
+| [[community/tenshinryu-sake|Tenshinryu: A Local Sake from Kitakyushu]] | The local sake that carries the Style's name |
 
 ## Philosophy
 
