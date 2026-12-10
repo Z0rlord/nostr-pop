@@ -2,7 +2,7 @@
 slug: index
 lang: ja
 title: 天心流兵法ウィキ — 索引
-updated: '2026-07-02'
+updated: 2026-12-10
 ---
 
 # 天心流兵法ウィキ（日本語）
@@ -125,6 +125,7 @@ updated: '2026-07-02'
 | [[philosophy/student-improvement|弟子の上達]] | 弟子の上達 |
 | [[philosophy/martial-arts-misunderstandings|古武道の誤解]] | 古武道の誤解 |
 | [[philosophy/message-to-practitioners|修行者へのメッセージ]] | 修行者へのメッセージ |
+| [[philosophy/martial-arts-and-character|武術と精神性]] | 危険な技術を修める者の責務 |
 
 ## 指導ガイド
 
