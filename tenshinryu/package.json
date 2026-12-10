@@ -48,6 +48,13 @@
     "typescript": "^5.8.3"
   },
   "overrides": {
-    "@grpc/grpc-js": "^1.14.7"
+    "@grpc/grpc-js": "^1.14.7",
+    "next": {
+      "postcss": "8.5.33"
+    },
+    "@prisma/config": {
+      "effect": "3.22.1",
+      "deepmerge-ts": "8.0.2"
+    }
   }
 }
