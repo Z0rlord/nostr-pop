@@ -107,6 +107,7 @@ updated: 2026-12-10
 | [[reiho/technique-of-respect|礼の技]] | 礼の技 |
 | [[reiho/sewing-haori|縫い物の場面]] | 羽織紐の縫い方 |
 | [[reiho/traditional-costume|伝統衣装]] | 伝統衣装 |
+| [[community/tenshinryu-sake|北九州地酒「天心流」]] | 流名を冠した北九州の地酒 |
 
 ## 思想
 

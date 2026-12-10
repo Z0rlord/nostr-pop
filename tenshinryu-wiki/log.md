@@ -468,3 +468,9 @@ Append-only timeline. Prefix: `## [YYYY-MM-DD] ingest|query|lint | …`
 - Pages created: `philosophy/martial-arts-and-character` in ja, es, el, fr, de, it, pt (full text; images not captured)
 - Pages updated: `index.md` in all seven locales; `philosophy/_index.md` (ja)
 - Notes: translations are from the Japanese original with the English edition as reference; not reviewed by a native speaker. pt `philosophy/_index` is still a stub and was not edited.
+## [2026-12-10] ingest | Tenshinryu: A Local Sake from Kitakyushu (北九州地酒「天心流」)
+
+- Raw: `raw/web/international-tenshinryu-net-tenshinryu-sake.md` (official English), `raw/web/tenshinryu-net-blog-3341-tenshinryu-sake-ja.md` (Japanese original, prime source)
+- Pages created: `community/tenshinryu-sake` (en, ja; image not captured; the free-trial notice at the end of the JA original left out)
+- Pages updated: `index.md` (en, ja)
+- Notes: EN and JA only.
