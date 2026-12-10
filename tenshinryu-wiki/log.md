@@ -454,3 +454,10 @@ Append-only timeline. Prefix: `## [YYYY-MM-DD] ingest|query|lint | …`
 - Raw: `raw/books/Tenshinryu_Shogakushu_2025.meta.yaml`, `raw/books/Tenshinryu_Foundations_and_Principles_1.meta.yaml`, `raw/books/Tenshinryu_Foundations_and_Principles_2.meta.yaml`
 - Pages updated: new full-text chapter trees `wiki/ja/sources/shogakushu-2025/` (60 pages, JA original incl. preface and all chapters), `wiki/en/sources/kuwami-foundations-principles-vol1/` (28 pages), `wiki/en/sources/kuwami-foundations-principles-vol2/` (35 pages); summary pages `sources/shogakushu-2025`, `sources/kuwami-foundations-principles-vol1`, `sources/kuwami-foundations-principles-vol2`, JA stub `sources/kuwami-foundations-principles-ch2`; index links (en/ja); updated `sources/kuwami-foundations-principles-ch2` provenance.
 - Notes: full text published with the author's permission granted via the user 2026-11-20 (the 2025 JA revised edition and its English Vol. 1 still carry a no-reproduction notice; the school-wiki publication is the authorized exception). JA text extracted from the official PDF with furigana (ruby) stripped; page numbers removed. EN Vol. 1 uses the official English PDF (the earlier Drive "ZB Copy" Google Doc was an incomplete OCR draft ending at p.75 — not used). The equipment section (着衣・武具・日本刀ほか) has no official English translation yet, so it is JA-only; ask whether a Vol. 3 translation exists if full EN coverage is wanted.
+
+## [2026-12-10] ingest | Martial Arts and Character (international.tenshinryu.net)
+
+- Raw: `raw/web/international-tenshinryu-net-martial-arts-and-character.md`
+- Pages created (EN): `philosophy/martial-arts-and-character` (full text, 10th Shike's essay, posted 2026-12-07; images not captured)
+- Pages updated: `philosophy/_index.md`, `index.md` (Philosophy tables)
+- Notes: EN only; JA/es/el/fr/de/it counterparts pending.
