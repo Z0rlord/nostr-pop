@@ -4,7 +4,7 @@ lang: en
 title: Philosophy — Index
 pair: ja/philosophy/_index
 tags: [philosophy]
-updated: 2026-07-03
+updated: 2026-12-10
 ---
 
 # Philosophy
@@ -25,6 +25,7 @@ Essays on practice, tradition, and character from international.tenshinryu.net a
 | [[philosophy/student-improvement|A concern is that students are not improving.]] | Student improvement concerns |
 | [[philosophy/martial-arts-misunderstandings|Misunderstandings and problems of Japanese traditional martial arts]] | Misunderstandings of kobudō |
 | [[philosophy/message-to-practitioners|A message to all Tenshin-ryu practitioners and those who are interested]] | Message to practitioners |
+| [[philosophy/martial-arts-and-character|Martial Arts and Character — The Responsibility of Those Who Study Dangerous Skills]] | Training does not make character; those who train must |
 
 Related: [[synthesis]] · [[reiho/_index|Reiho & Culture]] · [[guides/teaching-beginners|Teaching Beginners]]
 

@@ -2,7 +2,7 @@
 slug: index
 lang: en
 title: Tenshinryu Hyoho Wiki — Index
-updated: '2026-11-28'
+updated: 2026-12-10
 ---
 
 # Tenshinryu Hyoho Wiki (English)
@@ -157,6 +157,7 @@ Questions first: [[faq/index|Questions and answers]]. Is Tenshinryu connected to
 | [[philosophy/student-improvement|A concern is that students are not improving.]] | Student improvement concerns |
 | [[philosophy/martial-arts-misunderstandings|Misunderstandings and problems of Japanese traditional martial arts]] | Misunderstandings of kobudo |
 | [[philosophy/message-to-practitioners|A message to all Tenshin-ryu practitioners and those who are interested]] | Message to practitioners |
+| [[philosophy/martial-arts-and-character|Martial Arts and Character — The Responsibility of Those Who Study Dangerous Skills]] | Training does not make character; those who train must |
 
 ## Guides (instruction)
 
