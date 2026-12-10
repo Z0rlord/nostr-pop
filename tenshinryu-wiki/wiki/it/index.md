@@ -3,7 +3,7 @@ slug: index
 lang: it
 title: Wiki Hyōhō Tenshinryu — Indice
 pair: en/index
-updated: '2026-07-02'
+updated: 2026-12-10
 ---
 
 # Wiki de Hyōhō Tenshinryu (italiano)
@@ -118,6 +118,7 @@ Altre lingue: [inglese](../en/index.md) · [giapponese](../ja/index.md) · [grec
 | [[philosophy/student-improvement|A concern is that students are not improving.]] | Preocupaciones sobre el progreso del alumno |
 | [[philosophy/martial-arts-misunderstandings|Misunderstandings and problems of Japanese traditional martial arts]] | Malentendidos del kobudō |
 | [[philosophy/message-to-practitioners|A message to all Tenshin-ryu practitioners and those who are interested]] | Mensaje a los practicantes |
+| [[philosophy/martial-arts-and-character|Arti marziali e carattere — La responsabilità di chi studia tecniche pericolose]] | L'allenamento non forma il carattere; chi si allena deve formarlo |
 
 ## Guide (istruzione)
 

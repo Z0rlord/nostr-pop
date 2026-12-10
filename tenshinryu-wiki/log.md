@@ -461,3 +461,10 @@ Append-only timeline. Prefix: `## [YYYY-MM-DD] ingest|query|lint | …`
 - Pages created (EN): `philosophy/martial-arts-and-character` (full text, 10th Shike's essay, posted 2026-12-07; images not captured)
 - Pages updated: `philosophy/_index.md`, `index.md` (Philosophy tables)
 - Notes: EN only; JA/es/el/fr/de/it counterparts pending.
+
+## [2026-12-10] ingest | Martial Arts and Character: JA original + es/el/fr/de/it/pt
+
+- Raw: `raw/web/tenshinryu-net-blog-3347-martial-arts-and-character-ja.md` (Japanese original, prime source)
+- Pages created: `philosophy/martial-arts-and-character` in ja, es, el, fr, de, it, pt (full text; images not captured)
+- Pages updated: `index.md` in all seven locales; `philosophy/_index.md` (ja)
+- Notes: translations are from the Japanese original with the English edition as reference; not reviewed by a native speaker. pt `philosophy/_index` is still a stub and was not edited.
