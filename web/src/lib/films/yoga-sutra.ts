@@ -22,10 +22,11 @@ export interface YogaSutraTierConfig {
   usd: number;
 }
 
-export type YogaSutraTrailerType = "vimeo" | "video";
+export type YogaSutraTrailerType = "youtube" | "vimeo" | "video";
 
 export interface YogaSutraTrailerConfig {
   type: YogaSutraTrailerType;
+  youtubeId?: string;
   vimeoId?: string;
   url?: string;
 }
@@ -48,6 +49,47 @@ function parseVimeoIdFromUrl(raw: string): string | undefined {
   return undefined;
 }
 
+/** Default YouTube video ID for the official trailer (unlisted on @theyogasutramovie). */
+export const DEFAULT_YOGA_SUTRA_TRAILER_YOUTUBE_ID = "cB2WWjoLEFY";
+
+function parseYouTubeIdFromUrl(raw: string): string | undefined {
+  const shortMatch = raw.match(/youtu\.be\/([\w-]{11})/);
+  if (shortMatch) return shortMatch[1];
+
+  try {
+    const parsed = new URL(raw);
+    if (/(^|\.)(youtube|youtube-nocookie)\.com$/.test(parsed.hostname)) {
+      const watchParam = parsed.searchParams.get("v");
+      if (watchParam && /^[\w-]{11}$/.test(watchParam)) return watchParam;
+      const pathMatch = parsed.pathname.match(/\/(?:embed|shorts)\/([\w-]{11})/);
+      if (pathMatch) return pathMatch[1];
+    }
+  } catch {
+    /* not a URL */
+  }
+
+  return undefined;
+}
+
+/**
+ * YouTube video ID for the trailer: `FILM_YOGA_SUTRA_TRAILER_YOUTUBE_ID`,
+ * a YouTube URL in `FILM_YOGA_SUTRA_TRAILER_URL`, or the default above.
+ * Takes precedence over the legacy Vimeo env so the trailer embed plays
+ * without a Vimeo plan that allows embedding.
+ */
+export function yogaSutraTrailerYouTubeId(): string {
+  const dedicated = process.env.FILM_YOGA_SUTRA_TRAILER_YOUTUBE_ID?.trim();
+  if (dedicated && /^[\w-]{11}$/.test(dedicated)) return dedicated;
+
+  const url = process.env.FILM_YOGA_SUTRA_TRAILER_URL?.trim();
+  if (url) {
+    const fromUrl = parseYouTubeIdFromUrl(url);
+    if (fromUrl) return fromUrl;
+  }
+
+  return DEFAULT_YOGA_SUTRA_TRAILER_YOUTUBE_ID;
+}
+
 /** Vimeo numeric ID from `FILM_YOGA_SUTRA_TRAILER_VIMEO_ID` or parsed from trailer URL. */
 export function yogaSutraTrailerVimeoId(): string | undefined {
   const dedicated = process.env.FILM_YOGA_SUTRA_TRAILER_VIMEO_ID?.trim();
@@ -66,6 +108,9 @@ export function yogaSutraTrailerUrl(): string | undefined {
 }
 
 export function yogaSutraTrailer(): YogaSutraTrailerConfig | undefined {
+  const youtubeId = yogaSutraTrailerYouTubeId();
+  if (youtubeId) return { type: "youtube", youtubeId };
+
   const vimeoId = yogaSutraTrailerVimeoId();
   if (vimeoId) return { type: "vimeo", vimeoId };
 

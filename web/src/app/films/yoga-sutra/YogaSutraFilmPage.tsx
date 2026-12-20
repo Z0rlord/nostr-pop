@@ -21,6 +21,20 @@ interface YogaSutraFilmPageProps {
 }
 
 function TrailerPlayer({ trailer }: { trailer: YogaSutraTrailerConfig }) {
+  if (trailer.type === "youtube" && trailer.youtubeId) {
+    return (
+      <div className="aspect-video w-full overflow-hidden rounded-lg bg-black">
+        <iframe
+          src={`https://www.youtube.com/embed/${trailer.youtubeId}`}
+          title="Yoga Sutra trailer"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+          className="h-full w-full"
+        />
+      </div>
+    );
+  }
+
   if (trailer.type === "vimeo" && trailer.vimeoId) {
     return (
       <div className="aspect-video w-full overflow-hidden rounded-lg bg-black">
